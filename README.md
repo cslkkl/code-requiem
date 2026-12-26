@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="code-requiem — 芥末黄蜡烛与墨蓝脉搏线" width="96" height="96">
+</p>
+
 # 代码安魂曲 · Code Requiem
 
 > 输入任意公开 Git 仓库地址 → 用**纯确定性算法**打出 0–100 健康分 → 让 AI 把它写成一份**能直接贴进交接单**的文档。
