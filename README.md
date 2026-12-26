@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/brand/icon.png" alt="Code Requiem 徽章" width="96" height="96">
-</p>
-
 # 代码安魂曲 · Code Requiem
 
 > 输入任意公开 Git 仓库地址 → 用**纯确定性算法**打出 0–100 健康分 → 让 AI 把它写成一份**能直接贴进交接单**的文档。
@@ -10,10 +6,6 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.66-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://code-requiem-iczezzcmbgqssvxkaciarxe.streamlit.app)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-
-<p align="center">
-  <img src="docs/brand/hero.webp" alt="Code Requiem — 意象插画：版本树、彩窗与脉搏" width="100%">
-</p>
 
 **在线试用** → <https://code-requiem-iczezzcmbgqssvxkaciarxe.streamlit.app>
 
